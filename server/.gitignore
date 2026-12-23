@@ -1,0 +1,10 @@
+node_modules
+# .env
+
+# Ignore environment files
+# .env
+# server/.env
+
+.env
+
+uploads/

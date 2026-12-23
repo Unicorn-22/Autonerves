@@ -1,0 +1,314 @@
+source_zip,source_path,md5,final_location,status
+showroom.zip,client/.env,eda86144e9a540d41b96f1c28047d540,client/.env,KEPT unchanged
+showroom.zip,client/.gitignore,d9566700e8535935d03c1583474d790c,client/.gitignore,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/README.md,3f01850e9fce601d04d6dba39204c1d8,client/README.md,KEPT unchanged
+showroom.zip,client/eslint.config.js,ea5fa9590bc5a8caf28851562aaa0b09,client/eslint.config.js,KEPT unchanged
+showroom.zip,client/index.html,7cecb620c28e607b8c63ede0fe4b1c9a,client/index.html,KEPT unchanged
+showroom.zip,client/package-lock.json,b6c468829fde3b320a469a89dd90459e,client/package-lock.json,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/package.json,6981c959a5c9cd2ed4ed4108d5768315,client/package.json,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/postcss.config.js,ef3ba2a81ba19f8ea5ddf625521e96f0,client/postcss.config.js,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Ather 450X.avif,0070b837cffb08766592f1fdbdf8a711,client/public/images/vehicles/Ather 450X.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Bajaj Avenger.webp,f4a2aca987b579cd10a48805ef435ed2,client/public/images/vehicles/Bajaj Avenger.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Bajaj Chetak.jpeg,9de380895284b1261ddc93acec8e843c,client/public/images/vehicles/Bajaj Chetak.jpeg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Bajaj Dominar.avif,799803eecb2531f1caa8c250de1e9da2,client/public/images/vehicles/Bajaj Dominar.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Bajaj Platina.avif,de0a10538b4b2e95c87f1c123d90c67f,client/public/images/vehicles/Bajaj Platina.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Bajaj Pulsar.avif,7ee461b78259ac3443f55244daaf8b3b,client/public/images/vehicles/Bajaj Pulsar.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hero Glamour.png,c5e68fff9696eea9218d8360c590715b,client/public/images/vehicles/Hero Glamour.png,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hero Passion.webp,dde3da6c6c39b6380f4b17561cd2f8f4,client/public/images/vehicles/Hero Passion.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hero Splendor.avif,7866151d54fdba11a254cdafe38dcc9e,client/public/images/vehicles/Hero Splendor.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hero Vida V1.avif,57b6a94be5e0487b21ea29140fb013f6,client/public/images/vehicles/Hero Vida V1.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hero Xpulse.jpg,3044482dc0f21e36832d55c86a4b8912,client/public/images/vehicles/Hero Xpulse.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Accord.avif,e7ccc5b9610d7a145edff8f33c0be9fa,client/public/images/vehicles/Honda Accord.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Activa.png,0cb6d144ae940193c7c13e78a90829ef,client/public/images/vehicles/Honda Activa.png,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda CR-V.webp,56412d9549582ae1b94d4c137bf1233e,client/public/images/vehicles/Honda CR-V.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda City.jpeg,d4b722759c1ad2728d3cd6aa7864a12a,client/public/images/vehicles/Honda City.jpeg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Civic.webp,566d49e40eaaa7c334309f356782ebe3,client/public/images/vehicles/Honda Civic.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Hornet.avif,b1755d5ffd4c6a297743b8056ae04aca,client/public/images/vehicles/Honda Hornet.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Shine.avif,bd3069a6924da2454f19af3347a9ca3c,client/public/images/vehicles/Honda Shine.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Honda Unicorn.webp,d24070134a568edcae6830b8431d5fda,client/public/images/vehicles/Honda Unicorn.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hyundai Creta.avif,168f43b5b9bd434dd6334b19445ed56a,client/public/images/vehicles/Hyundai Creta.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hyundai Tucson.png,30ca99f672c71c7cfdad7cedf395ff37,client/public/images/vehicles/Hyundai Tucson.png,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hyundai i10.avif,c11e125b0599aa44ce6c5fbedbc26bec,client/public/images/vehicles/Hyundai i10.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Hyundai i20.jpg,f8cec8ea06e3dec45d2076bb03191b93,client/public/images/vehicles/Hyundai i20.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Kia EV6.avif,9fccd0c23324323038496b68bc43b981,client/public/images/vehicles/Kia EV6.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/MG Comet EV.webp,9c925760171a338669e1708494f433db,client/public/images/vehicles/MG Comet EV.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Mahindra XUV400.png,c325f8095e9b4963995a8f11ca94b7d6,client/public/images/vehicles/Mahindra XUV400.png,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,94adcf27f86d9bacb8774f1de000f53b,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,448c167ae2d89c3d2a07788d164bbc33,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,30df8fc142a8e7856ea6b0871a28ef27,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Maruti Suzuki Swift.jpg,8a6e702f09697c4af7015c400a05bec5,client/public/images/vehicles/Maruti Suzuki Swift.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Mercedes-Benz EQS.avif,8a9e8f628bc9413b64c4fd010c4eb1d9,client/public/images/vehicles/Mercedes-Benz EQS.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Ola S1 Pro.avif,85d176b4610789257c83ae2371450b37,client/public/images/vehicles/Ola S1 Pro.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Royal Enfield Bullet.webp,d7198d0d28dda96829e3b058f0bfed7f,client/public/images/vehicles/Royal Enfield Bullet.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Royal Enfield Classic 350.avif,9015d0a37b6efb35a62cc1bdf309f5c3,client/public/images/vehicles/Royal Enfield Classic 350.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Royal Enfield Himalayan.avif,a776ca5bc656cd1636ff2d0d48e705ba,client/public/images/vehicles/Royal Enfield Himalayan.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Royal Enfield Interceptor.webp,0e43dd3d4eadaa1ef739a89af535f342,client/public/images/vehicles/Royal Enfield Interceptor.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Suzuki Burgman Street EX.cms,65937a6eab77a3096a7679f72a803210,client/public/images/vehicles/Suzuki Burgman Street EX.cms,KEPT unchanged
+showroom.zip,client/public/images/vehicles/TVS iQube.webp,a5189e639355db6bb8d41070d44f833f,client/public/images/vehicles/TVS iQube.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Tata Nexon EV.avif,43f9236e7c7cf92b78189964e95beb09,client/public/images/vehicles/Tata Nexon EV.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Toyota Camry.png,91291c13d5597b61680ca4c9092c8dbf,client/public/images/vehicles/Toyota Camry.png,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Toyota Corolla.avif,a857eb837bab8dbb1b38456f3fb5c781,client/public/images/vehicles/Toyota Corolla.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Toyota Fortuner.jpg,911263d2fbe02ef33b32c3ce0a85e687,client/public/images/vehicles/Toyota Fortuner.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/Volvo XC40 Recharge.webp,d92e61570166a3736e0e9d659c3c5ab4,client/public/images/vehicles/Volvo XC40 Recharge.webp,KEPT unchanged
+showroom.zip,client/public/images/vehicles/oyota Corolla.avif,5bdad7058f4c3b8e867d6ac4efc44c63,client/public/images/vehicles/oyota Corolla.avif,KEPT unchanged
+showroom.zip,client/public/images/vehicles/thar.jpg,1a8165309b9e4f64cde73b55547731f8,client/public/images/vehicles/thar.jpg,KEPT unchanged
+showroom.zip,client/public/images/vehicles/wp3119881.jpg,0607ba3b92478746bc0db5e25442ccb0,client/public/images/vehicles/wp3119881.jpg,KEPT unchanged
+showroom.zip,client/src/App.css,4b379de34e0f592b6b324df0a59c4f88,client/src/App.css,KEPT unchanged
+showroom.zip,client/src/App.jsx,006af1e341f084b7dd430a45c3435f46,client/src/App.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/components/Footer.jsx,785c421cadabd2ea077d998eb7ec14e0,client/src/components/Footer.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/components/Navbar.jsx,872d2f1428382e7aca5497574de33810,client/src/components/Navbar.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/components/ProtectedRoute.jsx,180d9b8b53a4c8f1a1dc29cfc1f4481a,client/src/components/ProtectedRoute.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/contexts/AuthContext.jsx,84103eca771ef32b391406715e2322e0,client/src/contexts/AuthContext.jsx,KEPT unchanged
+showroom.zip,client/src/contexts/ComparisonContext.jsx,e1f643f8dd2697ca5ff59f03283aada5,client/src/contexts/ComparisonContext.jsx,KEPT unchanged
+showroom.zip,client/src/contexts/ImageSourceContext.jsx,bbad3d2d073386f86b06c6b371daee74,client/src/contexts/ImageSourceContext.jsx,KEPT unchanged
+showroom.zip,client/src/index.css,d5397bac7d6d44ff01dd28b677cf0bc4,client/src/index.css,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/layouts/MainLayout.jsx,b673d454a3351a02dfb1af65c58a3071,client/src/layouts/MainLayout.jsx,KEPT unchanged
+showroom.zip,client/src/main.jsx,e13723e2574429d9a6d849727e3ff695,client/src/main.jsx,KEPT unchanged
+showroom.zip,client/src/pages/AdminPanel.jsx,9c4833cac61ae21ce22cfbb2717b7f64,client/src/pages/AdminPanel.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/AuthCallback.jsx,d448f1bd416dbbdf5e689c37e31150e0,client/src/pages/AuthCallback.jsx,KEPT unchanged
+showroom.zip,client/src/pages/Home.jsx,cb2eb728a80e1ec0f6d1563f45a667fa,client/src/pages/Home.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/Login.jsx,3d95bc43adc6f187f4fae7ebc8fbfbed,client/src/pages/Login.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/NhtsaVariables.jsx,a09aa88bb2ff388df1b9b383b86aadfb,client/src/pages/NhtsaVariables.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/NotFound.jsx,9527696444bf78d43be1bc2564614cfe,client/src/pages/NotFound.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/Registration.jsx,7af81b37cc366798d765617043eaa86b,client/src/pages/Registration.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/ShowroomDetails.jsx,098e2414e9b0de1156962ab7256b8285,client/src/pages/ShowroomDetails.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/ShowroomLocator.jsx,51e722d8aa2c52ce4ba0b910e309256d,client/src/pages/ShowroomLocator.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/ShowroomManagement.jsx,5e44a593a3e6644f45113ca2db00d152,client/src/pages/ShowroomManagement.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/VehicleComparison.jsx,5b09fbbc3d33abb07bb31e1999f8f218,client/src/pages/VehicleComparison.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/VehicleDetails.jsx,f4919397ee4626a29152f0ca020048b8,client/src/pages/VehicleDetails.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/pages/VehicleListing.jsx,8ffaa57fe575ea238d9b5f9fa767fafa,client/src/pages/VehicleListing.jsx,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/src/services/authService.js,239c5a8f242be6636ec95da9f528ba64,client/src/services/authService.js,KEPT unchanged
+showroom.zip,client/src/services/showroomService.js,690de9ede6335cd7ff0fa569b3efc1f2,client/src/services/showroomService.js,KEPT unchanged
+showroom.zip,client/src/services/userService.js,8a55ace3169aa89117063bc0ff96af49,client/src/services/userService.js,KEPT unchanged
+showroom.zip,client/src/services/vehicleService.js,d3ab3b194714bf595fef375237344d29,client/src/services/vehicleService.js,KEPT unchanged
+showroom.zip,client/src/utils/Validation.js,3cb4e58e44eab68aab837ec68c1d83c7,client/src/utils/Validation.js,KEPT unchanged
+showroom.zip,client/src/utils/mapUtils.js,41694736296105bb6a17d2b78fc736f8,client/src/utils/mapUtils.js,KEPT unchanged
+showroom.zip,client/src/utils/vehicleImages.js,1fb02f74c768fa40d4247f5c56aa44f5,client/src/utils/vehicleImages.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/tailwind.config.js,3346df3fd0a1ea3f84440703bf8fd2cb,client/tailwind.config.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,client/vite.config.js,88439104b3c207f17d33ef3160e3b080,client/vite.config.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,server/.env,4f9f25396dff2a6c3ee1016b856bf5dc,server/.env,KEPT unchanged
+showroom.zip,server/.gitignore,d38484b04a27ffeda466969ff7309b30,server/.gitignore,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,server/config/db.js,d44293fa7dd3526bb8c812eda6da7802,server/config/db.js,KEPT unchanged
+showroom.zip,server/config/passport.js,7b111d9b6be30f54777ffda65a347c16,server/config/passport.js,KEPT unchanged
+showroom.zip,server/controllers/adminController.js,cd347e6b47c24793a4ed9bcc055a7dc4,server/controllers/adminController.js,KEPT unchanged
+showroom.zip,server/controllers/authController.js,a6b404d2fee1ce5f28b0e28997dc21ee,server/controllers/authController.js,KEPT unchanged
+showroom.zip,server/controllers/showroomController.js,f9f7cffe750f525c8f449becb153fa59,server/controllers/showroomController.js,KEPT unchanged
+showroom.zip,server/controllers/userController.js,788d4952688d1960f2d4713c473a4bfd,server/controllers/userController.js,KEPT unchanged
+showroom.zip,server/controllers/vehicleController.js,58f1937dabccf06a0204a01e58ef53e6,server/controllers/vehicleController.js,KEPT unchanged
+showroom.zip,server/middleware/admin.js,74c6a7240584816374dc5ec13c5691c2,server/middleware/admin.js,KEPT unchanged
+showroom.zip,server/middleware/auth.js,db5f416c7a51ee526917e167df739ba8,server/middleware/auth.js,KEPT unchanged
+showroom.zip,server/middleware/upload.js,f3c2dcb6311dc68478d4c2d554b9677b,server/middleware/upload.js,KEPT unchanged
+showroom.zip,server/models/Showroom.js,387aa4dbfc6bcf5e9664bd1c2e32ce19,server/models/Showroom.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,server/models/User.js,63509146cc58c3cbeeabee4f42621108,server/models/User.js,KEPT unchanged
+showroom.zip,server/models/Vehicle.js,88b44887ac2f3314b56d77005b13cb4a,server/models/Vehicle.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,server/package-lock.json,43e5d79d8e5e25048c2dece8a747412a,server/package-lock.json,KEPT unchanged
+showroom.zip,server/package.json,d0ab5bbd009d86ae3ca72e707a288c31,server/package.json,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom.zip,server/routes/adminRoutes.js,c8418ba32a29c859aad493b3d0fe27fe,server/routes/adminRoutes.js,KEPT unchanged
+showroom.zip,server/routes/authRoutes.js,145bb64ac02c58b280be5173bd726df3,server/routes/authRoutes.js,KEPT unchanged
+showroom.zip,server/routes/showroomRoutes.js,e2d04f8262f282f024fd4e8513797370,server/routes/showroomRoutes.js,KEPT unchanged
+showroom.zip,server/routes/userRoutes.js,455cc657570237a81889f2ef770bc0c1,server/routes/userRoutes.js,KEPT unchanged
+showroom.zip,server/routes/vehicleRoutes.js,225c352fda2ba220de99b90650e47af0,server/routes/vehicleRoutes.js,KEPT unchanged
+showroom.zip,server/server.js,cdfebdca45336f76399f04a667ba2cdf,server/server.js,KEPT unchanged
+showroom.zip,server/utils/seedData.js,bfdd06bae5b03edc7e8c59e2f0e65d2b,server/utils/seedData.js,MODIFIED in final (original archived at _archive/source-variants/showroom/)
+showroom_1_.zip,client/.env,eda86144e9a540d41b96f1c28047d540,client/.env,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/.gitignore,d9566700e8535935d03c1583474d790c,client/.gitignore,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/README.md,3f01850e9fce601d04d6dba39204c1d8,client/README.md,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/eslint.config.js,ea5fa9590bc5a8caf28851562aaa0b09,client/eslint.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/index.html,7cecb620c28e607b8c63ede0fe4b1c9a,client/index.html,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/package-lock.json,b6c468829fde3b320a469a89dd90459e,client/package-lock.json,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/package.json,6981c959a5c9cd2ed4ed4108d5768315,client/package.json,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/postcss.config.js,ef3ba2a81ba19f8ea5ddf625521e96f0,client/postcss.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Ather 450X.avif,0070b837cffb08766592f1fdbdf8a711,client/public/images/vehicles/Ather 450X.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Bajaj Avenger.webp,f4a2aca987b579cd10a48805ef435ed2,client/public/images/vehicles/Bajaj Avenger.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Bajaj Chetak.jpeg,9de380895284b1261ddc93acec8e843c,client/public/images/vehicles/Bajaj Chetak.jpeg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Bajaj Dominar.avif,799803eecb2531f1caa8c250de1e9da2,client/public/images/vehicles/Bajaj Dominar.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Bajaj Platina.avif,de0a10538b4b2e95c87f1c123d90c67f,client/public/images/vehicles/Bajaj Platina.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Bajaj Pulsar.avif,7ee461b78259ac3443f55244daaf8b3b,client/public/images/vehicles/Bajaj Pulsar.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hero Glamour.png,c5e68fff9696eea9218d8360c590715b,client/public/images/vehicles/Hero Glamour.png,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hero Passion.webp,dde3da6c6c39b6380f4b17561cd2f8f4,client/public/images/vehicles/Hero Passion.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hero Splendor.avif,7866151d54fdba11a254cdafe38dcc9e,client/public/images/vehicles/Hero Splendor.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hero Vida V1.avif,57b6a94be5e0487b21ea29140fb013f6,client/public/images/vehicles/Hero Vida V1.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hero Xpulse.jpg,3044482dc0f21e36832d55c86a4b8912,client/public/images/vehicles/Hero Xpulse.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Accord.avif,e7ccc5b9610d7a145edff8f33c0be9fa,client/public/images/vehicles/Honda Accord.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Activa.png,0cb6d144ae940193c7c13e78a90829ef,client/public/images/vehicles/Honda Activa.png,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda CR-V.webp,56412d9549582ae1b94d4c137bf1233e,client/public/images/vehicles/Honda CR-V.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda City.jpeg,d4b722759c1ad2728d3cd6aa7864a12a,client/public/images/vehicles/Honda City.jpeg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Civic.webp,566d49e40eaaa7c334309f356782ebe3,client/public/images/vehicles/Honda Civic.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Hornet.avif,b1755d5ffd4c6a297743b8056ae04aca,client/public/images/vehicles/Honda Hornet.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Shine.avif,bd3069a6924da2454f19af3347a9ca3c,client/public/images/vehicles/Honda Shine.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Honda Unicorn.webp,d24070134a568edcae6830b8431d5fda,client/public/images/vehicles/Honda Unicorn.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hyundai Creta.avif,168f43b5b9bd434dd6334b19445ed56a,client/public/images/vehicles/Hyundai Creta.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hyundai Tucson.png,30ca99f672c71c7cfdad7cedf395ff37,client/public/images/vehicles/Hyundai Tucson.png,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hyundai i10.avif,c11e125b0599aa44ce6c5fbedbc26bec,client/public/images/vehicles/Hyundai i10.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Hyundai i20.jpg,f8cec8ea06e3dec45d2076bb03191b93,client/public/images/vehicles/Hyundai i20.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Kia EV6.avif,9fccd0c23324323038496b68bc43b981,client/public/images/vehicles/Kia EV6.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/MG Comet EV.webp,9c925760171a338669e1708494f433db,client/public/images/vehicles/MG Comet EV.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Mahindra XUV400.png,c325f8095e9b4963995a8f11ca94b7d6,client/public/images/vehicles/Mahindra XUV400.png,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,94adcf27f86d9bacb8774f1de000f53b,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,448c167ae2d89c3d2a07788d164bbc33,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,30df8fc142a8e7856ea6b0871a28ef27,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Maruti Suzuki Swift.jpg,8a6e702f09697c4af7015c400a05bec5,client/public/images/vehicles/Maruti Suzuki Swift.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Mercedes-Benz EQS.avif,8a9e8f628bc9413b64c4fd010c4eb1d9,client/public/images/vehicles/Mercedes-Benz EQS.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Ola S1 Pro.avif,85d176b4610789257c83ae2371450b37,client/public/images/vehicles/Ola S1 Pro.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Royal Enfield Bullet.webp,d7198d0d28dda96829e3b058f0bfed7f,client/public/images/vehicles/Royal Enfield Bullet.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Royal Enfield Classic 350.avif,9015d0a37b6efb35a62cc1bdf309f5c3,client/public/images/vehicles/Royal Enfield Classic 350.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Royal Enfield Himalayan.avif,a776ca5bc656cd1636ff2d0d48e705ba,client/public/images/vehicles/Royal Enfield Himalayan.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Royal Enfield Interceptor.webp,0e43dd3d4eadaa1ef739a89af535f342,client/public/images/vehicles/Royal Enfield Interceptor.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Suzuki Burgman Street EX.cms,65937a6eab77a3096a7679f72a803210,client/public/images/vehicles/Suzuki Burgman Street EX.cms,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/TVS iQube.webp,a5189e639355db6bb8d41070d44f833f,client/public/images/vehicles/TVS iQube.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Tata Nexon EV.avif,43f9236e7c7cf92b78189964e95beb09,client/public/images/vehicles/Tata Nexon EV.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Toyota Camry.png,91291c13d5597b61680ca4c9092c8dbf,client/public/images/vehicles/Toyota Camry.png,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Toyota Corolla.avif,a857eb837bab8dbb1b38456f3fb5c781,client/public/images/vehicles/Toyota Corolla.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Toyota Fortuner.jpg,911263d2fbe02ef33b32c3ce0a85e687,client/public/images/vehicles/Toyota Fortuner.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/Volvo XC40 Recharge.webp,d92e61570166a3736e0e9d659c3c5ab4,client/public/images/vehicles/Volvo XC40 Recharge.webp,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/oyota Corolla.avif,5bdad7058f4c3b8e867d6ac4efc44c63,client/public/images/vehicles/oyota Corolla.avif,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/thar.jpg,1a8165309b9e4f64cde73b55547731f8,client/public/images/vehicles/thar.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/public/images/vehicles/wp3119881.jpg,0607ba3b92478746bc0db5e25442ccb0,client/public/images/vehicles/wp3119881.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/App.css,4b379de34e0f592b6b324df0a59c4f88,client/src/App.css,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/App.jsx,e7724805cb446f4761f97b38c1b3492e,_archive/source-variants/showroom_1_/client/src/App.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+showroom_1_.zip,client/src/components/Footer.jsx,785c421cadabd2ea077d998eb7ec14e0,client/src/components/Footer.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/components/Navbar.jsx,d9ea0b2e878e483cb773affe9d215bed,_archive/source-variants/showroom_1_/client/src/components/Navbar.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+showroom_1_.zip,client/src/components/ProtectedRoute.jsx,180d9b8b53a4c8f1a1dc29cfc1f4481a,client/src/components/ProtectedRoute.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/contexts/AuthContext.jsx,84103eca771ef32b391406715e2322e0,client/src/contexts/AuthContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/contexts/ComparisonContext.jsx,e1f643f8dd2697ca5ff59f03283aada5,client/src/contexts/ComparisonContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/contexts/ImageSourceContext.jsx,bbad3d2d073386f86b06c6b371daee74,client/src/contexts/ImageSourceContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/index.css,d5397bac7d6d44ff01dd28b677cf0bc4,client/src/index.css,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/layouts/MainLayout.jsx,b673d454a3351a02dfb1af65c58a3071,client/src/layouts/MainLayout.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/main.jsx,e13723e2574429d9a6d849727e3ff695,client/src/main.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/AuthCallback.jsx,d448f1bd416dbbdf5e689c37e31150e0,client/src/pages/AuthCallback.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/Home.jsx,8f22d7a109a1c335c0890c5f7c3a18c7,_archive/source-variants/showroom_1_/client/src/pages/Home.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+showroom_1_.zip,client/src/pages/Login.jsx,3d95bc43adc6f187f4fae7ebc8fbfbed,client/src/pages/Login.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/NhtsaVariables.jsx,a09aa88bb2ff388df1b9b383b86aadfb,client/src/pages/NhtsaVariables.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/NotFound.jsx,9527696444bf78d43be1bc2564614cfe,client/src/pages/NotFound.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/Registration.jsx,7af81b37cc366798d765617043eaa86b,client/src/pages/Registration.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/ShowroomDetails.jsx,098e2414e9b0de1156962ab7256b8285,client/src/pages/ShowroomDetails.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/ShowroomLocator.jsx,51e722d8aa2c52ce4ba0b910e309256d,client/src/pages/ShowroomLocator.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/ShowroomManagement.jsx,e6beefe6d1cac5825af98e6a5c0a12e7,_archive/source-variants/showroom_1_/client/src/pages/ShowroomManagement.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+showroom_1_.zip,client/src/pages/VehicleComparison.jsx,5b09fbbc3d33abb07bb31e1999f8f218,client/src/pages/VehicleComparison.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/VehicleDetails.jsx,f4919397ee4626a29152f0ca020048b8,client/src/pages/VehicleDetails.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/pages/VehicleListing.jsx,8ffaa57fe575ea238d9b5f9fa767fafa,client/src/pages/VehicleListing.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/services/authService.js,239c5a8f242be6636ec95da9f528ba64,client/src/services/authService.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/services/showroomService.js,690de9ede6335cd7ff0fa569b3efc1f2,client/src/services/showroomService.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/services/vehicleService.js,d3ab3b194714bf595fef375237344d29,client/src/services/vehicleService.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/utils/Validation.js,3cb4e58e44eab68aab837ec68c1d83c7,client/src/utils/Validation.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/utils/mapUtils.js,41694736296105bb6a17d2b78fc736f8,client/src/utils/mapUtils.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/src/utils/vehicleImages.js,1fb02f74c768fa40d4247f5c56aa44f5,client/src/utils/vehicleImages.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/tailwind.config.js,3346df3fd0a1ea3f84440703bf8fd2cb,client/tailwind.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,client/vite.config.js,88439104b3c207f17d33ef3160e3b080,client/vite.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/.env,4f9f25396dff2a6c3ee1016b856bf5dc,server/.env,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/.gitignore,d38484b04a27ffeda466969ff7309b30,server/.gitignore,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/config/db.js,d44293fa7dd3526bb8c812eda6da7802,server/config/db.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/config/passport.js,7b111d9b6be30f54777ffda65a347c16,server/config/passport.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/controllers/authController.js,a6b404d2fee1ce5f28b0e28997dc21ee,server/controllers/authController.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/controllers/showroomController.js,f9f7cffe750f525c8f449becb153fa59,server/controllers/showroomController.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/controllers/userController.js,788d4952688d1960f2d4713c473a4bfd,server/controllers/userController.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/controllers/vehicleController.js,58f1937dabccf06a0204a01e58ef53e6,server/controllers/vehicleController.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/middleware/auth.js,db5f416c7a51ee526917e167df739ba8,server/middleware/auth.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/middleware/upload.js,f3c2dcb6311dc68478d4c2d554b9677b,server/middleware/upload.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/models/Showroom.js,387aa4dbfc6bcf5e9664bd1c2e32ce19,server/models/Showroom.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/models/User.js,63509146cc58c3cbeeabee4f42621108,server/models/User.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/models/Vehicle.js,88b44887ac2f3314b56d77005b13cb4a,server/models/Vehicle.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/package-lock.json,43e5d79d8e5e25048c2dece8a747412a,server/package-lock.json,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/package.json,d0ab5bbd009d86ae3ca72e707a288c31,server/package.json,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/routes/authRoutes.js,145bb64ac02c58b280be5173bd726df3,server/routes/authRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/routes/showroomRoutes.js,e2d04f8262f282f024fd4e8513797370,server/routes/showroomRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/routes/userRoutes.js,455cc657570237a81889f2ef770bc0c1,server/routes/userRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/routes/vehicleRoutes.js,225c352fda2ba220de99b90650e47af0,server/routes/vehicleRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+showroom_1_.zip,server/server.js,33a64d497ad78967ee086286156795ef,_archive/source-variants/showroom_1_/server/server.js,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+showroom_1_.zip,server/utils/seedData.js,bfdd06bae5b03edc7e8c59e2f0e65d2b,server/utils/seedData.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/.env,eda86144e9a540d41b96f1c28047d540,client/.env,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/.gitignore,426c2e36d52c96e646eadd4057d5ff73,_archive/source-variants/project_1_/client/.gitignore,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/README.md,3f01850e9fce601d04d6dba39204c1d8,client/README.md,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/eslint.config.js,ea5fa9590bc5a8caf28851562aaa0b09,client/eslint.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/index.html,52cd9507d8f557b8792efecb0bbc7383,_archive/source-variants/project_1_/client/index.html,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/package-lock.json,b6c468829fde3b320a469a89dd90459e,client/package-lock.json,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/package.json,6981c959a5c9cd2ed4ed4108d5768315,client/package.json,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/postcss.config.js,ef3ba2a81ba19f8ea5ddf625521e96f0,client/postcss.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Bajaj Dominar.avif,799803eecb2531f1caa8c250de1e9da2,client/public/images/vehicles/Bajaj Dominar.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Bajaj Platina.avif,de0a10538b4b2e95c87f1c123d90c67f,client/public/images/vehicles/Bajaj Platina.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Bajaj Pulsar.avif,7ee461b78259ac3443f55244daaf8b3b,client/public/images/vehicles/Bajaj Pulsar.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Hero Glamour.png,c5e68fff9696eea9218d8360c590715b,client/public/images/vehicles/Hero Glamour.png,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Hero Passion.webp,dde3da6c6c39b6380f4b17561cd2f8f4,client/public/images/vehicles/Hero Passion.webp,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Honda CR-V.webp,56412d9549582ae1b94d4c137bf1233e,client/public/images/vehicles/Honda CR-V.webp,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Honda City.jpeg,d4b722759c1ad2728d3cd6aa7864a12a,client/public/images/vehicles/Honda City.jpeg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Honda Civic.webp,566d49e40eaaa7c334309f356782ebe3,client/public/images/vehicles/Honda Civic.webp,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Honda Hornet.avif,b1755d5ffd4c6a297743b8056ae04aca,client/public/images/vehicles/Honda Hornet.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Honda Shine.avif,bd3069a6924da2454f19af3347a9ca3c,client/public/images/vehicles/Honda Shine.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Hyundai Creta.avif,168f43b5b9bd434dd6334b19445ed56a,client/public/images/vehicles/Hyundai Creta.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Hyundai i10.avif,c11e125b0599aa44ce6c5fbedbc26bec,client/public/images/vehicles/Hyundai i10.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Hyundai i20.jpg,f8cec8ea06e3dec45d2076bb03191b93,client/public/images/vehicles/Hyundai i20.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,94adcf27f86d9bacb8774f1de000f53b,client/public/images/vehicles/Maruti Suzuki Baleno.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,448c167ae2d89c3d2a07788d164bbc33,client/public/images/vehicles/Maruti Suzuki Dzire.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,30df8fc142a8e7856ea6b0871a28ef27,client/public/images/vehicles/Maruti Suzuki Ertiga.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Maruti Suzuki Swift.jpg,8a6e702f09697c4af7015c400a05bec5,client/public/images/vehicles/Maruti Suzuki Swift.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Royal Enfield Bullet.webp,d7198d0d28dda96829e3b058f0bfed7f,client/public/images/vehicles/Royal Enfield Bullet.webp,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Royal Enfield Himalayan.avif,a776ca5bc656cd1636ff2d0d48e705ba,client/public/images/vehicles/Royal Enfield Himalayan.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Royal Enfield Interceptor.webp,0e43dd3d4eadaa1ef739a89af535f342,client/public/images/vehicles/Royal Enfield Interceptor.webp,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Toyota Camry.png,91291c13d5597b61680ca4c9092c8dbf,client/public/images/vehicles/Toyota Camry.png,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/Toyota Fortuner.jpg,911263d2fbe02ef33b32c3ce0a85e687,client/public/images/vehicles/Toyota Fortuner.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/oyota Corolla.avif,5bdad7058f4c3b8e867d6ac4efc44c63,client/public/images/vehicles/oyota Corolla.avif,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/thar.jpg,1a8165309b9e4f64cde73b55547731f8,client/public/images/vehicles/thar.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/images/vehicles/wp3119881.jpg,0607ba3b92478746bc0db5e25442ccb0,client/public/images/vehicles/wp3119881.jpg,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/public/vite.svg,8e3a10e157f75ada21ab742c022d5430,client/public/vite.svg (+archive),RESTORED in place (unique to this variant)
+project_1_.zip,client/src/App.css,4b379de34e0f592b6b324df0a59c4f88,client/src/App.css,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/App.jsx,9fa51eb892ece15da97d98e66c8bb725,_archive/source-variants/project_1_/client/src/App.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/assets/react.svg,f0402b67b6ce880f65666bb49e841696,client/src/assets/react.svg (+archive),RESTORED in place (unique to this variant)
+project_1_.zip,client/src/components/Footer.jsx,0b32c0419d2b8d9947c680f393ea5e0b,_archive/source-variants/project_1_/client/src/components/Footer.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/components/Navbar.jsx,b3a11ca454bebdb7d7e2c9a8a33988d0,_archive/source-variants/project_1_/client/src/components/Navbar.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/components/ProtectedRoute.jsx,53d33a9cfb462d3a2877095c1f98e975,_archive/source-variants/project_1_/client/src/components/ProtectedRoute.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/contexts/AuthContext.jsx,84103eca771ef32b391406715e2322e0,client/src/contexts/AuthContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/contexts/ComparisonContext.jsx,e1f643f8dd2697ca5ff59f03283aada5,client/src/contexts/ComparisonContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/contexts/ImageSourceContext.jsx,bbad3d2d073386f86b06c6b371daee74,client/src/contexts/ImageSourceContext.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/index.css,c040ed42da55bbd3300ce3fb11cfc458,_archive/source-variants/project_1_/client/src/index.css,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/layouts/MainLayout.jsx,b673d454a3351a02dfb1af65c58a3071,client/src/layouts/MainLayout.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/main.jsx,e13723e2574429d9a6d849727e3ff695,client/src/main.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/pages/AuthCallback.jsx,d448f1bd416dbbdf5e689c37e31150e0,client/src/pages/AuthCallback.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/pages/Home.jsx,10a2d31455ca85bb043cc1b23d9e8871,_archive/source-variants/project_1_/client/src/pages/Home.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/Login.jsx,52190d7b4ba4ad773738ba4c0f21b546,_archive/source-variants/project_1_/client/src/pages/Login.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/NhtsaVariables.jsx,a09aa88bb2ff388df1b9b383b86aadfb,client/src/pages/NhtsaVariables.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/pages/NotFound.jsx,9527696444bf78d43be1bc2564614cfe,client/src/pages/NotFound.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/pages/Registration.jsx,4d70768409164c78cc42bd64c6642871,_archive/source-variants/project_1_/client/src/pages/Registration.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/ShowroomDetails.jsx,098e2414e9b0de1156962ab7256b8285,client/src/pages/ShowroomDetails.jsx,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/pages/ShowroomLocator.jsx,d00058a4352fe64b962e6a3ab64b80a1,_archive/source-variants/project_1_/client/src/pages/ShowroomLocator.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/ShowroomManagement.jsx,e6beefe6d1cac5825af98e6a5c0a12e7,_archive/source-variants/project_1_/client/src/pages/ShowroomManagement.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/VehicleComparison.jsx,d1bef12fcf96f3d1697ededb95a4a720,_archive/source-variants/project_1_/client/src/pages/VehicleComparison.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/VehicleDetails.jsx,890ef6347a3880f11fd03665070d28bb,_archive/source-variants/project_1_/client/src/pages/VehicleDetails.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/pages/VehicleListing.jsx,bb94de0e2769813d1e4ffc99f57187e7,_archive/source-variants/project_1_/client/src/pages/VehicleListing.jsx,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/src/services/authService.js,239c5a8f242be6636ec95da9f528ba64,client/src/services/authService.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/services/showroomService.js,690de9ede6335cd7ff0fa569b3efc1f2,client/src/services/showroomService.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/services/vehicleService.js,d3ab3b194714bf595fef375237344d29,client/src/services/vehicleService.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/utils/Validation.js,3cb4e58e44eab68aab837ec68c1d83c7,client/src/utils/Validation.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/utils/mapUtils.js,41694736296105bb6a17d2b78fc736f8,client/src/utils/mapUtils.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/src/utils/vehicleImages.js,15814eca2747750f1779fba3648fd6e1,_archive/source-variants/project_1_/client/src/utils/vehicleImages.js,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,client/tailwind.config.js,3346df3fd0a1ea3f84440703bf8fd2cb,client/tailwind.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,client/vite.config.js,88439104b3c207f17d33ef3160e3b080,client/vite.config.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/.env,2aca863f8dc2fb7c37dfb54841ca2344,_archive/source-variants/project_1_/server/.env,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,server/.gitignore,9dcf64d676af06e785a5f1353b8b103d,_archive/source-variants/project_1_/server/.gitignore,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,server/config/db.js,d44293fa7dd3526bb8c812eda6da7802,server/config/db.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/config/passport.js,7b111d9b6be30f54777ffda65a347c16,server/config/passport.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/controllers/authController.js,a6b404d2fee1ce5f28b0e28997dc21ee,server/controllers/authController.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/controllers/showroomController.js,f9f7cffe750f525c8f449becb153fa59,server/controllers/showroomController.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/controllers/userController.js,788d4952688d1960f2d4713c473a4bfd,server/controllers/userController.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/controllers/vehicleController.js,7840eeaf28b9eed83a97130bf1a30661,_archive/source-variants/project_1_/server/controllers/vehicleController.js,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,server/middleware/auth.js,db5f416c7a51ee526917e167df739ba8,server/middleware/auth.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/middleware/upload.js,f3c2dcb6311dc68478d4c2d554b9677b,server/middleware/upload.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/models/Showroom.js,387aa4dbfc6bcf5e9664bd1c2e32ce19,server/models/Showroom.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/models/User.js,63509146cc58c3cbeeabee4f42621108,server/models/User.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/models/Vehicle.js,f53944de8b7997acd9587749fad4d0be,_archive/source-variants/project_1_/server/models/Vehicle.js,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,server/package-lock.json,43e5d79d8e5e25048c2dece8a747412a,server/package-lock.json,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/package.json,d0ab5bbd009d86ae3ca72e707a288c31,server/package.json,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/routes/authRoutes.js,145bb64ac02c58b280be5173bd726df3,server/routes/authRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/routes/showroomRoutes.js,e2d04f8262f282f024fd4e8513797370,server/routes/showroomRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/routes/userRoutes.js,455cc657570237a81889f2ef770bc0c1,server/routes/userRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/routes/vehicleRoutes.js,225c352fda2ba220de99b90650e47af0,server/routes/vehicleRoutes.js,IDENTICAL to base file -> single copy kept (no information lost)
+project_1_.zip,server/server.js,381b0993d4cff89d07422430de296b3c,_archive/source-variants/project_1_/server/server.js,DIFFERENT CONTENT from base -> preserved in archive; reconciled in final (see MERGE_REPORT.md)
+project_1_.zip,server/utils/seedData.js,b68c944d3c143e5f1d3b296e1e132940,_archive/source-variants/project_1_/server/utils/seedData.js,MERGED: unique data merged into server/utils/seedData.js; verbatim copy also at server/utils/seedData.legacy.js
+shadcn-ui_1_.zip,.hintrc,a6149fe36ee828e40758abd528a52829,docs/design-reference/shadcn-ui/.hintrc,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,.vite/deps/_metadata.json,f8e76936fe38bd7a7383153c085787df,docs/design-reference/shadcn-ui/.vite/deps/_metadata.json,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,.vite/deps/package.json,2324363c71f28a5b7e946a38dc2d9293,docs/design-reference/shadcn-ui/.vite/deps/package.json,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,.vite/deps_temp_281e3f33/package.json,859587523a5d5eb99155451a1118d413,docs/design-reference/shadcn-ui/.vite/deps_temp_281e3f33/package.json,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,.vscode/settings.json,19751b2a32e46d1ba1477f357123a898,docs/design-reference/shadcn-ui/.vscode/settings.json,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,css/styles.css,4728b673d3fdb95a6a175430611654f9,docs/design-reference/shadcn-ui/css/styles.css,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,index.html,e43a6a267eeb4d6a2080f0da29eb2eed,docs/design-reference/shadcn-ui/index.html,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,js/app.js,8772c4d0c7d44902eedaaeb390a29ef7,docs/design-reference/shadcn-ui/js/app.js,PRESERVED verbatim (design reference; tokens/layout applied across client)
+shadcn-ui_1_.zip,js/data.js,a3f5d37fa04c1b1039775bd1063253fe,docs/design-reference/shadcn-ui/js/data.js,PRESERVED verbatim; its records also merged into server seed via server/data/reference-showroom-data.json

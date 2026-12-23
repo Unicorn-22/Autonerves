@@ -1,0 +1,11 @@
+const router = require('express').Router();
+const protect = require('../middleware/auth');
+const optionalAuth = require('../middleware/optionalAuth');
+const enquiry = require('../controllers/enquiryController');
+const admin = require('../middleware/admin');
+const requireStaff = (req,res,next) => ['admin','dealer'].includes(req.user?.role) ? next() : res.status(403).json({ message: 'Staff access required.' });
+router.post('/', optionalAuth, enquiry.create);
+router.get('/mine', protect, enquiry.mine);
+router.get('/', protect, requireStaff, enquiry.list);
+router.patch('/:id/status', protect, requireStaff, enquiry.updateStatus);
+module.exports = router;

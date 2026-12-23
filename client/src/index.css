@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AUTONERVES design tokens: glossy black canvas, dark charcoal surfaces, deep red, royal blue and copper. */
+@layer base {
+  :root {
+    --background: 240 6% 4%;
+    --foreground: 0 0% 96%;
+    --card: 225 8% 9%;
+    --card-foreground: 0 0% 96%;
+    --popover: 225 8% 9%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 351 78% 46%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 225 7% 15%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 225 7% 15%;
+    --muted-foreground: 220 8% 68%;
+    --accent: 225 7% 15%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 225 7% 18%;
+    --input: 225 7% 26%;
+    --ring: 24 50% 58%;
+    --radius: 0.75rem;
+    color-scheme: dark;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground font-sans antialiased overflow-x-hidden; }
+  h1, h2 { @apply font-display; }
+  ::selection { background: hsl(var(--primary) / .45); }
+}
+
+@layer components {
+  .text-gradient { background: linear-gradient(100deg, #e6b48f, #c98a5e 45%, #f3d9c6); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .bg-gradient-brand { background-image: linear-gradient(115deg, #8e0e23, #c4172f 55%, #7b2a55); }
+  .rule-brand { height: 2px; background: linear-gradient(90deg, #c4172f, #c98a5e, #3f6ae0); }
+  .panel { @apply rounded-2xl border bg-card p-5; box-shadow: inset 0 1px 0 rgb(255 255 255 / .04); }
+  .field { @apply w-full rounded-lg border px-3 py-2 text-sm; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-muted-foreground; }
+  .chip { @apply rounded-full border px-4 py-1.5 text-sm transition hover:border-copper; }
+  .chip-on { @apply border-copper bg-copper/15 text-copper-light; }
+  .lift { @apply transition duration-300 hover:-translate-y-1 hover:border-copper/60 hover:shadow-2xl hover:shadow-crimson/10; }
+  .page { @apply container px-4 py-10; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Leaflet (maps) + AOS follow the dark theme */
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: hsl(var(--card)); color: hsl(var(--foreground)); border: 1px solid hsl(var(--border)); }
+.leaflet-container a.leaflet-popup-close-button { color: hsl(var(--muted-foreground)); }
+.leaflet-container { font-family: inherit; border-radius: var(--radius); }
+
+/* Form controls inherit the shadcn look everywhere (lower precedence than utility classes) */
+@layer base {
+  input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]), select, textarea {
+    background-color: hsl(var(--secondary) / .4);
+    color: hsl(var(--foreground));
+    border-color: hsl(var(--input));
+  }
+  input::placeholder, textarea::placeholder { color: hsl(var(--muted-foreground)); }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline: none; box-shadow: 0 0 0 2px hsl(var(--ring) / .6); }
+  option { background: hsl(var(--card)); color: hsl(var(--foreground)); }
+}
