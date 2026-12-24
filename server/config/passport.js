@@ -30,13 +30,23 @@ if (googleClientId && googleClientSecret) {
           const role = req.oauthRole === "dealer" ? "dealer" : "buyer";
           let user = await User.findOne({ email: email.toLowerCase() });
           if (user) {
-            if (user.isActive === false) return done(null, false, { message: "inactive" });
-            if (!user.googleId) {
-              user.googleId = profile.id;
-              await user.save();
-            }
-            return done(null, user);
-          }
+  if (user.isActive === false) {
+    return done(null, false);
+  }
+
+  if (user.role !== role && user.role !== 'admin') {
+    return done(
+      new Error(`This is a ${user.role} account. Please use the ${user.role} login page.`)
+    );
+  }
+
+  if (!user.googleId) {
+    user.googleId = profile.id;
+    await user.save();
+  }
+
+  return done(null, user);
+}
 
           user = await User.create({
             googleId: profile.id,
